@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WAVplayer", "WAVplayer.csproj", "{B234D674-7DDC-420D-BEA0-084ABB60F257}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B234D674-7DDC-420D-BEA0-084ABB60F257}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B234D674-7DDC-420D-BEA0-084ABB60F257}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B234D674-7DDC-420D-BEA0-084ABB60F257}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B234D674-7DDC-420D-BEA0-084ABB60F257}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D8533843-4A49-414C-A9FB-BC090A4D9B75}
+	EndGlobalSection
+EndGlobal
